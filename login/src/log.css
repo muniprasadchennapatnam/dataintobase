@@ -1,0 +1,42 @@
+.login{
+    text-align: center;
+    
+    margin: 100px ;
+    display: grid;
+    width: 500px;
+    height: 300px;
+    border:2px solid black;
+    border-radius: 10px;
+   
+}.login input{
+    margin: 10px;
+}
+.nav{
+   border:1px solid rgb(79, 43, 43);
+    background-color: rgb(101, 150, 150);
+    margin: 0px;
+    padding: 0px;
+    border-radius: 0px;
+    
+  
+  
+}
+.sec{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+body{
+    margin:0px;
+    padding:0px;
+}
+.mu{
+    margin:20px;
+}
+.submit button{
+background-color: rgb(162, 170, 177);
+   
+    border-radius: 5px;
+    margin:5px;
+    
+}
