@@ -13,7 +13,7 @@ const PORT=process.env.port;
 
 
 
-mongoose.connect("mongodb+srv://chmuniprasad06_db_user:Muni2005@cluster0.ai01f7h.mongodb.net/products?appName=Cluster0")
+mongoose.connect(process.env.mongo_url)
 .then( () => {
     console.log("database connected sucessfully")
 })

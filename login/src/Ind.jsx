@@ -18,9 +18,26 @@ function Ind() {
       },
       body:JSON.stringify(proData)
     })
-
   }
+const menu=async () =>{
+  try{
+  const d = await fetch("http://localhost:5000/prodects/getobj")
+  const c=await d.json()
+  return c
+ 
+  }
+  catch(e){
+      console.log("error",e)
+  }
+
+}
+useEffect(()=>{
+  menu()
+},[])
+
+
   return (
+    <div>
     <form onSubmit={data}>
     <div className="sec">
     <div className ="login">
@@ -38,7 +55,10 @@ function Ind() {
 
     </div>
     </form>
+    
+    </div>
   )
+
 }
 
 export default Ind
